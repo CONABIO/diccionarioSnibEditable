@@ -2115,7 +2115,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     <fieldid>categoriainfraespecie</fieldid>
     <dwcField>Incluido en taxonRank</dwcField>
     <description>Nombre de la categoría taxonómica infraespecífica.</description>
-    <datatype>varchar (50).</datatype>
+    <datatype>varchar (50)</datatype>
     <encoding>UTF-8</encoding>
     <dataRules>
       <rule>El valor vacío significa que la categoría infraespecífica no fue proporcionada o que el taxón está determinado a una categoría superior.</rule>
