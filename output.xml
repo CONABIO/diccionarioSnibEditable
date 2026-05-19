@@ -1451,7 +1451,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     <fieldid>vegetacionserenanalcms</fieldid>
     <dwcField>Sin equivalencia</dwcField>
     <description>Cobertura del suelo para los países de Centroamérica, Colombia y El Caribe.</description>
-    <datatype>varchar (70).</datatype>
+    <datatype>varchar (70)</datatype>
     <encoding>UTF-8</encoding>
     <notes>
       <note><![CDATA[<p>Campo resultado del proceso de estandarizaci&oacute;n y compleci&oacute;n realizado por la CONABIO.</p>]]></note>
