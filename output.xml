@@ -3403,7 +3403,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     </ordenTabla>
     <fieldName>Institución</fieldName>
     <fieldid>institucion</fieldid>
-    <dwcField>institutionCode</dwcField>
+    <dwcField>Incluido en institutionCode</dwcField>
     <description>Siglas y nombre de la institución que custodia la colección científica, o que avala el registro de un ejemplar (observado o reportado en literatura).</description>
     <datatype>varchar (255)</datatype>
     <encoding>UTF-8</encoding>
