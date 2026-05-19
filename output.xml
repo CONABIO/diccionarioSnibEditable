@@ -2343,7 +2343,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     <encoding>UTF-8</encoding>
     <dataRules>
       <rule>El valor vacío significa que el taxón al que está determinado el ejemplar no se encuentra en el Catálogo Taxonómico de la Biota en México (CAT) de la CONABIO o en el Catálogo de la Vida (COL), o que el estatus del taxón original (familia, género, especie) es no resuelto.</rule>
-      <rule>El dato No asignado significa que el sistema de clasificación de referencia utilizado en el CAT o en COL, no consideran esta categoría taxonómica.</rule>
+      <rule>El dato No Asignado en el sistema de clasificación de referencia utilizado en el CAT o en COL, se utiliza para señalar que un organismo aún no ha sido clasificado dentro de una categoría o taxón específico.</rule>
     </dataRules>
     <syntaxRules>
       <rule>El dato se escribe con la primera letra en mayúscula.</rule>
