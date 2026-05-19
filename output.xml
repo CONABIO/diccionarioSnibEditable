@@ -4248,7 +4248,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     </ordenTabla>
     <fieldName>URL del ejemplar</fieldName>
     <fieldid>urlejemplar</fieldid>
-    <dwcField>Incluido en bibliographicCitation y references</dwcField>
+    <dwcField>Incluido en bibliographicCitation y en references</dwcField>
     <description>Dirección de internet que permite consultar la información del ejemplar proporcionada en las bases de datos originales y la estandarizada por la CONABIO de tipo curatorial, taxonómica y geográfica.</description>
     <datatype>varchar (255)</datatype>
     <encoding>UTF-8</encoding>
