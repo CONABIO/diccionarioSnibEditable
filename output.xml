@@ -240,7 +240,7 @@ En la columna clasesusvseries se presenta una clasificación más general, con e
     </ordenTabla>
     <fieldName>Validación de la ubicación respecto al ambiente</fieldName>
     <fieldid>validacionambiente</fieldid>
-    <dwcField>Incluido en georeferenceVerificationStatus</dwcField>
+    <dwcField></dwcField>
     <description>Resultado de la validación de la ubicación de la coordenada geográfica con respecto al ambiente conocido para el taxón asociado al ejemplar, realizada por la CONABIO.</description>
     <datatype>varchar (100)</datatype>
     <encoding>UTF-8</encoding>
