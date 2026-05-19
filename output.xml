@@ -2627,7 +2627,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
       <prev>categoriainfraespecievalida</prev>
       <next>autorvalido</next>
     </orden>
-    <downloadGeoportal>true</downloadGeoportal>
+    <downloadGeoportal>false</downloadGeoportal>
     <downloadSnib>true</downloadSnib>
     <ordenTabla>
       <after>categoriainfraespecievalida</after>
@@ -2636,7 +2636,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     <fieldid>categoriainfraespecie2valida</fieldid>
     <dwcField>Sin equivalencia</dwcField>
     <description>Nombre de la categoría taxonómica subinfraespecífica del nombre válido.</description>
-    <datatype>varchar (50).</datatype>
+    <datatype>varchar (50)</datatype>
     <encoding>UTF-8</encoding>
     <dataRules>
       <rule>El valor vacío significa que el nombre corresponde a una infraespecie o a alguna categoría taxonómica superior.</rule>
