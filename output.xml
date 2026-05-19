@@ -35,7 +35,7 @@ En la columna clasesusvseries se presenta una clasificación más general, con e
     </ordenTabla>
     <fieldName>Región de recolecta u observación</fieldName>
     <fieldid>region</fieldid>
-    <dwcField>Sin equivalencia</dwcField>
+    <dwcField>higherGeography</dwcField>
     <description>País, estado y municipio o su división política original equivalente, registrados para el ejemplar por el recolector u observador.</description>
     <datatype>varchar (150)</datatype>
     <encoding>UTF-8</encoding>
