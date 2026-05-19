@@ -3683,7 +3683,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     </ordenTabla>
     <fieldName>Día de la determinación</fieldName>
     <fieldid>diadeterminacion</fieldid>
-    <dwcField>Sin equivalencia</dwcField>
+    <dwcField>Incluido en dateIdentified</dwcField>
     <description>Día en que se realizó la determinación del ejemplar.</description>
     <datatype>tinyint (4)</datatype>
     <dataRules>
