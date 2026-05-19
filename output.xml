@@ -3231,11 +3231,13 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
       <rule>En el valor Apéndice I se incluyen todas las especies en peligro de extinción. El comercio en especímenes de esas especies se autoriza solamente bajo circunstancias excepcionales.</rule>
       <rule>En el valor Apéndice II se incluyen especies que no están en peligro de extinción, pero cuyo comercio debe controlarse para evitar una utilización incompatible con su supervivencia.</rule>
       <rule>En el valor Apéndice III se incluyen las especies que están protegidas al menos en un país, el cual ha solicitado la asistencia de otras Partes en la CITES para controlar su comercio.</rule>
+      <rule>En el valor CITES 2022 se usa para las especies exóticas, exóticas-invasoras o criptogénicas dentro de alguno de los Apéndices de CITES. De acuerdo con la Autoridad Científica de la CITES en México, a estas especies no se les asignará un Apéndice, este se incluirá como parte de las observaciones.</rule>
     </dataRules>
     <ejemplar>
       <key>0003fecf1d881fc57c625200daddd9b6</key>
       <key>29d36bf839fd23159e93e08268410276</key>
       <key>8d1da7b5ff77c8c71b55b69dfaba9ca0</key>
+      <key>122aa61ea203251ce8c067941a811db6</key>
     </ejemplar>
     <campos>
       <campo>especievalida</campo>
