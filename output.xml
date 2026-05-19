@@ -725,9 +725,6 @@ o en otro país o en aguas internacionales.</subregla></rule>
     <notes>
       <note><![CDATA[<p>Disponible solo en la descarga de ejemplares del SNIB MX en &nbsp;<a href="../ejemplares/descarga/" target="_blank" rel="noopener">https://www.snib.mx/ejemplares/descarga/</a></p>]]></note>
     </notes>
-    <dataRules>
-      <rule>El valor vacío significa que el dato que no fue proporcionado en la base de datos original.</rule>
-    </dataRules>
     <syntaxRules>
       <rule>El dato está escrito en mayúsculas y sin acentos.</rule>
     </syntaxRules>
