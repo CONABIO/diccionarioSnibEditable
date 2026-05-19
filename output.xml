@@ -2150,7 +2150,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     <fieldid>categoriainfraespecie2</fieldid>
     <dwcField>incluido en taxonRank</dwcField>
     <description>Nombre de la categoría taxonómica subordinada a una categoría infraespecífica.</description>
-    <datatype>varchar (50).</datatype>
+    <datatype>varchar (50)</datatype>
     <encoding>UTF-8</encoding>
     <dataRules>
       <rule>El valor vacío significa que la categoría subinfraespecífica se desconoce o que el taxón está determinado a una categoría superior.</rule>
