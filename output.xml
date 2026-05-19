@@ -1024,7 +1024,7 @@ o en otro país o en aguas internacionales.</subregla></rule>
     </ordenTabla>
     <fieldName>Altitud </fieldName>
     <fieldid>altitudmapa</fieldid>
-    <dwcField>minimunElevationInMeters</dwcField>
+    <dwcField>minimumElevationInMeters</dwcField>
     <description>Altitud donde se ubica la coordenada geográfica, es obtenida del modelo de elevación ASTER GDEM2.</description>
     <datatype>smallint (6)</datatype>
     <notes>
