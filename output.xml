@@ -3649,7 +3649,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     </ordenTabla>
     <fieldName>Mes de la determinación</fieldName>
     <fieldid>mesdeterminacion</fieldid>
-    <dwcField>Sin equivalencia</dwcField>
+    <dwcField>Incluido en dateIdentified</dwcField>
     <description>Mes en que se realizó la determinación del ejemplar.</description>
     <datatype>tinyint (4)</datatype>
     <dataRules>
