@@ -2836,7 +2836,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     <fieldName>Taxón extinto</fieldName>
     <fieldid>taxonextinto</fieldid>
     <dwcField>Sin equivalencia</dwcField>
-    <description>Indica si corresponde a un taxón (especie o grupo taxonómico superior como familia, orden, etc) cuya desaparición se ha confirmado.</description>
+    <description>Indica si corresponde a un taxón (especie o grupo taxonómico superior como familia, orden, etc.) cuya desaparición se ha confirmado.</description>
     <datatype>enum</datatype>
     <encoding>UTF-8</encoding>
     <dataRules>
