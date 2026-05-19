@@ -1,1 +1,1 @@
-urlejemplar|Datos del recurso
+urlorigen|Datos del recurso
