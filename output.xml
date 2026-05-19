@@ -4222,7 +4222,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     </ordenTabla>
     <fieldName>URL del origen del ejemplar</fieldName>
     <fieldid>urlorigen</fieldid>
-    <dwcField>Incluido en bibliographicCitation y references</dwcField>
+    <dwcField>Incluido en bibliographicCitation y en references</dwcField>
     <description>Dirección de internet que permite consultar la información del ejemplar en su fuente original.</description>
     <datatype>varchar (255)</datatype>
     <encoding>UTF-8</encoding>
