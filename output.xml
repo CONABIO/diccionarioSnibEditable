@@ -1828,20 +1828,19 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     <datatype>varchar (50)</datatype>
     <encoding>UTF-8</encoding>
     <notes>
-      <note>&lt;p&gt;Se puede ver el nombre tal cual lo escribi&amp;oacute; el proveedor de datos, utilizando el campo&amp;nbsp; &lt;a href="../diccionarioSNIB/#term-urlejemplar"&gt;URLEjemplar&lt;/a&gt; .&lt;/p&gt;</note>
-      <note>&lt;p&gt;La CONABIO realiz&amp;oacute; limpieza y homologaci&amp;oacute;n de este campo mediante la correcci&amp;oacute;n de errores de escritura y de datos que no corresponden con el campo.&lt;/p&gt;</note>
-      <note>&lt;p&gt;La equivalencia en Darwin Core puede ser phylum, pero en la CONABIO hemos decidido privilegiar los datos actualmente en uso (v&amp;aacute;lidos), indicamos este campo sin equivalencia con Darwin Core en lugar de phylum que lo asignamos al campo &lt;a href="../diccionarioSNIB/#term-phylumdivisionvalido"&gt;phylumdivisionvalido&lt;/a&gt;.&lt;/p&gt;</note>
+      <note><![CDATA[<p>Se puede ver el nombre tal cual lo escribi&oacute; el proveedor de datos, utilizando el campo&nbsp; <a href="../diccionarioSNIB/#term-urlejemplar" target="_blank" rel="noopener">URLEjemplar</a> .</p>]]></note>
+      <note><![CDATA[<p>La CONABIO realiz&oacute; limpieza y homologaci&oacute;n de este campo mediante la correcci&oacute;n de errores de escritura y de datos que no corresponden con el campo.</p>]]></note>
+      <note><![CDATA[<p>La equivalencia en Darwin Core puede ser phylum, pero en la CONABIO hemos decidido privilegiar los datos actualmente en uso (v&aacute;lidos), indicamos este campo sin equivalencia con Darwin Core en lugar de phylum que lo asignamos al campo <a href="../diccionarioSNIB/#term-phylumdivisionvalido" target="_blank" rel="noopener">phylumdivisionvalido</a>.</p>]]></note>
     </notes>
     <dataRules>
       <rule>El valor vacío significa que el phylum o división no fue proporcionado en las bases de datos originales.</rule>
       <rule>Cuando la división o phylum no se encuentra en el Catálogo Taxonómico de la Biota en México (CAT) de la CONABIO o en el Catálogo de la Vida (COL), en este campo se presenta el dato proporcionado en las bases de datos originales.</rule>
-      <rule>El dato No asignado significa que el sistema de clasificación de referencia utilizado en el CAT o en COL, no consideran esta categoría taxonómica.</rule>
+      <rule>El dato No Asignado en el sistema de clasificación de referencia utilizado en el CAT o en COL, se utiliza para señalar que un organismo aún no ha sido clasificado dentro de una categoría o taxón específico.</rule>
     </dataRules>
     <syntaxRules>
       <rule>El dato se escribe con la primera letra en mayúscula.</rule>
     </syntaxRules>
     <ejemplar>
-      <key>9d0d3a25a1407348776fef1ded21612d</key>
       <key>089358604705ab4c93c5a27ae5c4ecf6</key>
       <key>7de457774a02e5060d733ac2674b3ca0</key>
       <key>09d4079c0a7f104f64e183845b2ed89a</key>
