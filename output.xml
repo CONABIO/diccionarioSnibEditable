@@ -3615,7 +3615,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     </ordenTabla>
     <fieldName>Año de la determinación</fieldName>
     <fieldid>aniodeterminacion</fieldid>
-    <dwcField>Sin equivalencia</dwcField>
+    <dwcField>Incluido en dateIdentified</dwcField>
     <description>Año en que se realizó la determinación del ejemplar.</description>
     <datatype>smallint (6)</datatype>
     <dataRules>
