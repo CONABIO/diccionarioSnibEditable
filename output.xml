@@ -2599,7 +2599,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     <fieldid>categoriainfraespecievalida</fieldid>
     <dwcField>Sin equivalencia</dwcField>
     <description>Nombre de la categoría taxonómica infraespecífica del nombre válido.</description>
-    <datatype>varchar (50).</datatype>
+    <datatype>varchar (50)</datatype>
     <encoding>UTF-8</encoding>
     <dataRules>
       <rule>El valor vacío significa que el nombre corresponde a una especie o a alguna categoría taxonómica superior.</rule>
