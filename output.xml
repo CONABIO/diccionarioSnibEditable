@@ -2429,13 +2429,12 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     <encoding>UTF-8</encoding>
     <dataRules>
       <rule>El valor vacío significa que el taxón al que está determinado el ejemplar no se encuentra en el Catálogo Taxonómico de la Biota en México (CAT) de la CONABIO o en el Catálogo de la Vida (COL), o que el estatus del taxón original (familia, género, especie) es no resuelto.</rule>
-      <rule>El dato No asignado significa que el sistema de clasificación de referencia utilizado en el CAT o en COL, no consideran esta categoría taxonómica.</rule>
+      <rule>El dato No Asignado en el sistema de clasificación de referencia utilizado en el CAT o en COL, se utiliza para señalar que un organismo aún no ha sido clasificado dentro de una categoría o taxón específico.</rule>
     </dataRules>
     <syntaxRules>
       <rule>El dato se escribe con la primera letra en mayúscula.</rule>
     </syntaxRules>
     <ejemplar>
-      <key>9d0d3a25a1407348776fef1ded21612d</key>
       <key>08254be3bfe06c058c578be30d515bc7</key>
       <key>015d493c5ee78e6d1a0141f00404cf37</key>
       <key>6e8115d8bbd3b755e81e6c7e9bf4e655</key>
@@ -4346,9 +4345,13 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     <fieldName>Versión</fieldName>
     <fieldid>version</fieldid>
     <dwcField>Sin equivalencia</dwcField>
-    <description>Versión que corresponde a las decisiones de los procesos de revisión aplicados a los datos en la CONABIO, así como, la información de referencia (mapas, catálogos, etc.) que se utiliza para realizar dicha revisión durante la integración al SNIB. Cada vez que se cambien estas decisiones, se cambiará la versión del SNIB y se publicará el documento de versión, que describe los nuevos procesos y referencias correspondientes a la versión citada en este campo.</description>
+    <description>Versión que corresponde a las decisiones de los procesos de revisión aplicados a los datos en la CONABIO, así como, la información de referencia (mapas, catálogos, etc.) que se utiliza para realizar dicha revisión durante la integración al SNIB. Cada vez que se cambien estas decisiones, se cambiará la versión del SNIB y se publicará el documento que describe los nuevos procesos y referencias correspondientes a la versión citada en este campo.</description>
     <datatype>varchar (7)</datatype>
     <encoding>UTF-8</encoding>
+    <notes>
+      <note><![CDATA[<p>El documento que describe las consideraciones y referencias usadas para revisar la informaci&oacute;n durante la integraci&oacute;n al SNIB, se encuentra en la secci&oacute;n "Integrar" de la p&aacute;gina <a href="../ejemplares/docs/" target="_blank" rel="noopener">https://www.snib.mx/ejemplares/docs/</a></p>
+<p>Su nombre corresponder&aacute; con la versi&oacute;n del SNIB actual, por ejemplo "Documento de procesos de ejemplares del snib versi&oacute;n 2025-12"</p>]]></note>
+    </notes>
     <syntaxRules>
       <rule>Se muestra con el formato aaaa-mm.</rule>
     </syntaxRules>
