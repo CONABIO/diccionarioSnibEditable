@@ -3748,7 +3748,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     <fieldid>calificadordeterminacion</fieldid>
     <dwcField>identificationQualifier</dwcField>
     <description>Anotación acerca de la incertidumbre en la identificación taxonómica del ejemplar.</description>
-    <datatype>varchar (100).</datatype>
+    <datatype>varchar (100)</datatype>
     <encoding>UTF-8</encoding>
     <dataRules>
       <rule>El valor vacío significa que el dato no es aplicable para el registro.</rule>
