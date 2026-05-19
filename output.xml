@@ -468,9 +468,6 @@ límite, del país registrado para el ejemplar. En este caso el dato es diferent
     <notes>
       <note><![CDATA[<p>Disponible s&oacute;lo en la descarga de ejemplares del SNIB MX en&nbsp; &nbsp;<a href="../ejemplares/descarga/" target="_blank" rel="noopener">https://www.snib.mx/ejemplares/descarga/</a></p>]]></note>
     </notes>
-    <dataRules>
-      <rule>El valor vacío significa que el dato no fue proporcionado en la base de datos original.</rule>
-    </dataRules>
     <syntaxRules>
       <rule>El dato está escrito en mayúsculas y sin acentos.</rule>
     </syntaxRules>
