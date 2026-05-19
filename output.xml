@@ -737,6 +737,9 @@ o en otro país o en aguas internacionales.</subregla></rule>
     <syntaxRules>
       <rule>El dato está escrito en mayúsculas y sin acentos.</rule>
     </syntaxRules>
+    <infoRules>
+      <rule>Dado que la información de este campo corresponde a la reportada por el recolector u observador, puede contener valores que no corresponden a un municipio o división política equivalente.</rule>
+    </infoRules>
     <ejemplar>
       <key>026aecd38043e4d00effbb98365cadf8</key>
       <key>81aa987c65ef7c873df11f2b7c8ed8a0</key>

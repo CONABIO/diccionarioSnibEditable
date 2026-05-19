@@ -1,1 +1,1 @@
-coleccion|Datos del ejemplar/observación
+municipiooriginal|Información geográfica
