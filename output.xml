@@ -3134,7 +3134,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     </ordenTabla>
     <fieldName>Especie exótica o exótica invasora</fieldName>
     <fieldid>exoticainvasora</fieldid>
-    <dwcField>establishmentMeans</dwcField>
+    <dwcField>Sin equivalencia</dwcField>
     <description>Indica si una especie está catalogada como exótica, exótica invasora o criptogénica de México.</description>
     <datatype>varchar (50)</datatype>
     <encoding>UTF-8</encoding>
