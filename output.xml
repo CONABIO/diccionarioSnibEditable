@@ -3365,7 +3365,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     </ordenTabla>
     <fieldName>Colección</fieldName>
     <fieldid>coleccion</fieldid>
-    <dwcField>collectionCode</dwcField>
+    <dwcField>incluido en collectionCode</dwcField>
     <description>Siglas y nombre oficiales de la colección que resguarda al ejemplar.</description>
     <datatype>varchar (150)</datatype>
     <encoding>UTF-8</encoding>
