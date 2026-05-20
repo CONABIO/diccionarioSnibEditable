@@ -3490,6 +3490,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
       <campo>grupobio</campo>
       <campo>especievalida</campo>
       <campo>procedenciaejemplar</campo>
+      <campo>proyecto</campo>
     </campos>
   </snibTerm>
   <snibTerm>
