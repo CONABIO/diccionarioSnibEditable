@@ -3295,14 +3295,14 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     <datatype>varchar (100)</datatype>
     <encoding>UTF-8</encoding>
     <notes>
-      <note><![CDATA[<p>Algunas especies pueden contener m&aacute;s de una categor&iacute;a de residencia. Las categor&iacute;as de residencia de aves, son las usadas por NABCI URL: <a href="https://www.biodiversidad.gob.mx/media/1/ciencia-ciudadana/documentos/Lista_actualizada_aos_2019.pdf">https://www.biodiversidad.gob.mx/media/1/ciencia-ciudadana/documentos/Lista_actualizada_aos_2019.pdf</a>&nbsp;</p>]]></note>
+      <note><![CDATA[<p>Algunas especies pueden contener m&aacute;s de una categor&iacute;a de residencia. Las categor&iacute;as de residencia de aves, son las usadas por NABCI URL: <a href="https://www.biodiversidad.gob.mx/media/1/ciencia-ciudadana/documentos/Lista_actualizada_aos_2019.pdf" target="_blank" rel="noopener">https://www.biodiversidad.gob.mx/media/1/ciencia-ciudadana/documentos/Lista_actualizada_aos_2019.pdf</a>&nbsp;</p>]]></note>
     </notes>
     <dataRules>
       <rule>El dominio de los valores permitidos está dado por:<subregla>Migratoria de invierno (MI)</subregla><subregla>Residente (R)</subregla><subregla>Migratoria de verano (MV)</subregla><subregla>Transitoria (T)</subregla><subregla>Oceánica (O)</subregla><subregla>Accidental (A)</subregla></rule>
       <rule>El valor vacío significa que la especie no tiene clasificación de su residencia o que no se trata de un ave.</rule>
     </dataRules>
     <syntaxRules>
-      <rule>Cuando el taxón tiene más de un tipo de residencia, se separa con “, ” seguido de un espacio y posteriormente otro.</rule>
+      <rule>Cuando el taxón tiene más de un tipo de residencia, se separa con “;” seguido de un espacio y posteriormente otro.</rule>
     </syntaxRules>
     <ejemplar>
       <key>f94468e9473846b23dee710283253427</key>
