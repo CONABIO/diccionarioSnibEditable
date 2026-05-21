@@ -3472,9 +3472,12 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
     <fieldName>Número de catálogo</fieldName>
     <fieldid>numcatalogo</fieldid>
     <dwcField>catalogNumber</dwcField>
-    <description>Identificador único del ejemplar en la colección biológica. En las bases de datos aVerAves y Naturalista, correspondientes a observaciones de  ciencia ciudadana, este valor equivale al identificador del registro.</description>
+    <description>Identificador único del ejemplar en la colección biológica.</description>
     <datatype>varchar (100)</datatype>
     <encoding>UTF-8</encoding>
+    <notes>
+      <note><![CDATA[<p>En las bases de datos aVerAves y Naturalista, correspondientes a observaciones de &nbsp;ciencia ciudadana, el n&uacute;mero de cat&aacute;logo equivale al identificador del registro.</p>]]></note>
+    </notes>
     <dataRules>
       <rule>El valor NO DISPONIBLE significa que el dato se desconoce.</rule>
       <rule>El valor NO APLICA significa que el ejemplar proviene de una observación, excepto para las bases de datos aVerAves y Naturalista.</rule>
