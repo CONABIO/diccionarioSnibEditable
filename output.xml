@@ -3018,7 +3018,7 @@ https://www.snib.mx/diccionarioSNIB/#anexo-3</rule>
       <rule>El valor vacío significa que no se cuenta con información de la forma de crecimiento de la planta.</rule>
     </dataRules>
     <syntaxRules>
-      <rule>Cuando el taxón tiene más de una forma de crecimiento, se separa con “,” seguido de un espacio y posteriormente otra forma.</rule>
+      <rule>Cuando el taxón tiene más de una forma de crecimiento, se separa con “;” seguido de un espacio y posteriormente otra forma.</rule>
     </syntaxRules>
     <ejemplar>
       <key>0736480b850bc36d7840bf40ef2f7127</key>
